@@ -1,0 +1,29 @@
+## Install the .NET Version Manager (DNVM) and the .NET Execution Environment (DNX)
+
+To install DNVM, Run the following curl command:
+
+    curl -sSL https://raw.githubusercontent.com/aspnet/Home/dev/dnvminstall.sh | DNX_BRANCH=dev sh && source ~/.dnx/dnvm/dnvm.sh
+
+Use DNVM to install DNX for .NET Core:
+
+    dnvm upgrade -r coreclr
+
+Please see [Install ASP.NET 5 from the command-line](https://docs.asp.net/en/latest/getting-started/installing-on-mac.html#install-the-net-version-manager-dnvm) for more detail.
+
+## Download Scissorhands.NET
+
+Download the app via `git clone`:
+
+    git clone https://github.com/aliencube/Scissorhands.NET.git scissorhands
+
+Move into the directory, and then install the dependencies with `dnu restore`. ASP.NET 5 is still in progress; that means you may require [additional feeds](https://www.myget.org/gallery/aspnet-contrib) for certain dependencies. CLI supports fallback source with `-f` flag.
+
+    cd scissorhands
+    dnu restore -f https://www.myget.org/F/aspnet-contrib/api/v3/index.json
+
+We are ready to go! Go to the `./src/Scissorhands.WebApp` directory, and then run the app.
+
+    cd ./src/Scissorhands.WebApp
+    dnx web
+
+Navigate to `localhost:5000`. To stop the web server, press `Ctrl + C`.
