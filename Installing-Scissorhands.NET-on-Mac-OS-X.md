@@ -8,6 +8,12 @@ Use DNVM to install DNX for .NET Core:
 
     dnvm upgrade -r coreclr
 
+Or, Use DNVM to install DNX for [Mono](http://www.mono-project.com/docs/getting-started/install/mac/):
+
+    dnvm upgrade -r mono
+
+In this case, DNVM doesn't install Mono automatically. You may need to install [Mono](http://www.mono-project.com/download/) for OS X. Alternatively, you can install Mono via [Homebrew](http://brew.sh/).
+
 Please see [Install ASP.NET 5 from the command-line](https://docs.asp.net/en/latest/getting-started/installing-on-mac.html#install-the-net-version-manager-dnvm) for more detail.
 
 ## Download Scissorhands.NET
