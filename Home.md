@@ -3,7 +3,7 @@ Welcome to the Scissorhands.NET wiki!
 ## Setup ##
 
 * Windows
-* [OSX](../OSX)
+* [OSX](OSX)
 * Linux
 
 
