@@ -3,7 +3,7 @@ Welcome to the Scissorhands.NET wiki!
 ## Setup ##
 
 * Windows
-* [OSX](OSX)
+* [OSX](Installing-Scissorhands.NET-on-Mac-OS-X)
 * Linux
 
 
