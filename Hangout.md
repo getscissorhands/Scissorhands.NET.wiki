@@ -6,8 +6,8 @@
 * https://github.com/aliencube/CSharp-Coding-Guidelines/
 
 ## Front-end stack
-희망편: TypeScript + Ng2
-절망편: jQuery + bootstrap
+* 희망편: TypeScript + Ng2
+* 절망편: jQuery + bootstrap
 
 ## Issues
 * User Story
