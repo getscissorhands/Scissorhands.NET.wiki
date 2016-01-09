@@ -3,7 +3,9 @@
 ## Install Package
 
 ```
-sudo apt-get install -y unzip build-essential automake libtool curl libunwind8 gettext libssl-dev libcurl4-openssl-dev zlib1g libicu-dev uuid-dev
+sudo apt-get install -y unzip build-essential automake libtool \
+curl libunwind8 gettext libssl-dev libcurl4-openssl-dev \
+zlib1g libicu-dev uuid-dev
 
 sudo add-apt-repository ppa:git-core/ppa
 sudo apt-get update && sudo apt-get install -y git
@@ -14,7 +16,8 @@ sudo apt-get update && sudo apt-get install -y git
 ### Add .NET cli feed (option)
 
 ```
-sudo sh -c 'echo "deb [arch=amd64] http://apt-mo.trafficmanager.net/repos/dotnet/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'
+sudo sh -c 'echo "deb [arch=amd64] http://apt-mo.trafficmanager.net/repos/dotnet/ trusty main" > \
+/etc/apt/sources.list.d/dotnetdev.list'
 sudo apt-key adv --keyserver apt-mo.trafficmanager.net --recv-keys 417A0893
 sudo apt-get update
 
@@ -25,7 +28,8 @@ sudo apt-get install -y dotnet
 
 ```
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
-echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | \
+sudo tee /etc/apt/sources.list.d/mono-xamarin.list
 sudo apt-get update
 
 sudo apt-get install -y mono-complete ca-certificates-mono
@@ -34,7 +38,8 @@ sudo apt-get install -y mono-complete ca-certificates-mono
 ### Install the .NET Version Manager (DNVM)
 
 ```
-curl -sSL https://raw.githubusercontent.com/aspnet/Home/dev/dnvminstall.sh | DNX_BRANCH=dev sh && source ~/.dnx/dnvm/dnvm.sh
+curl -sSL https://raw.githubusercontent.com/aspnet/Home/dev/dnvminstall.sh | \
+DNX_BRANCH=dev sh && source ~/.dnx/dnvm/dnvm.sh
 
 source ~/.dnx/dnvm/dnvm.sh
 or 
