@@ -10,7 +10,7 @@
 * 절망편: jQuery + bootstrap
 
 ## Issues
-* User Story
-* Feature
+* User Story (영어로)
+* Feature (한글 혹은 영어로)
 
 _빠진 것 있으면 추가바람_
