@@ -1,4 +1,4 @@
-## Install the .NET Version Manager (DNVM) and the .NET Execution Environment (DNX)
+## Install .NET Version Manager (DNVM) and .NET Execution Environment (DNX)
 
 To install DNVM, Run the following curl command:
 
