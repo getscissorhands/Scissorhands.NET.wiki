@@ -29,9 +29,9 @@ Move into the src directory, and then install the dependencies with `dnu restore
 
 We are ready to go! Let's run the app.
 
-Go to the `Scissorhands.WebApp` directory
+Go to the `Scissorhands.NET` directory
 
-    cd Scissorhands.WebApp
+    cd Scissorhands.NET
     dnx web
 
 Navigate to `localhost:5000`. To stop the web server, press `Ctrl + C`.
