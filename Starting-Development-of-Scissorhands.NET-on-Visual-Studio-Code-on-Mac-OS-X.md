@@ -28,8 +28,11 @@ And choose a specific .NET version as follows:
 
 1. Open the project directory on Visual Studio.
 2. Open any .cs file in the project (e.g. src/Scissorshands.WebApp/Startup.cs)
-3. Click a text "5 Projects" at the bottom right corner of the VS Code window
-4. It will show you a list of sub-project's project.json files
+3. Click a text "5 Projects" at the bottom right corner of the VS Code window.
+![5projects](https://cloud.githubusercontent.com/assets/718319/12349050/738d5c02-bb21-11e5-878f-d2dbb9b80b0f.png)
+4. The list of sub-project's project.json files will be shown.
+![Project.json list](https://cloud.githubusercontent.com/assets/718319/12348908/5371401a-bb20-11e5-81a4-8b82c3b510e7.png)
 5. Choose `project.json /src/Scissorhands.WebApp`
 6. Now it is ready to go!
 7. Hit `Cmd + L, Shift + R, Return` to run `dnx web`
+![dnx web](https://cloud.githubusercontent.com/assets/718319/12348950/9dfbe6e4-bb20-11e5-8139-ba7770bc1e5a.png)
