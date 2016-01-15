@@ -22,7 +22,7 @@ Welcome to the Scissorhands.NET wiki!
 ## Contribution ##
 
 * Guidelines
-
+* [Development setup on OS X](Starting-Development-of-Scissorhands.NET-on-Visual-Studio-Code-on-Mac-OS-X)
 
 ## Licences ##
 
