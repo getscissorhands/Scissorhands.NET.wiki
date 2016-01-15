@@ -16,20 +16,22 @@ In this case, DNVM doesn't install Mono automatically. You may need to install [
 
 Please see [Install ASP.NET 5 from the command-line](https://docs.asp.net/en/latest/getting-started/installing-on-mac.html#install-the-net-version-manager-dnvm) for more detail.
 
-## Download Scissorhands.NET
+## Clone Scissorhands.NET and restore
 
 Download the app via `git clone`:
 
     git clone https://github.com/aliencube/Scissorhands.NET.git scissorhands
 
-Move into the directory, and then install the dependencies with `dnu restore`. ASP.NET 5 is still in progress; that means you may require [additional feeds](https://www.myget.org/gallery/aspnet-contrib) for certain dependencies. CLI supports fallback source with `-f` flag.
+Move into the src directory, and then install the dependencies with `dnu restore`. ASP.NET 5 is still in progress; that means you may require [additional feeds](https://www.myget.org/gallery/aspnet-contrib) for certain dependencies. CLI supports fallback source with `-f` flag.
 
-    cd scissorhands
+    cd scissorhands/src
     dnu restore -f https://www.myget.org/F/aspnet-contrib/api/v3/index.json
 
-We are ready to go! Go to the `./src/Scissorhands.WebApp` directory, and then run the app.
+We are ready to go! Let's run the app.
 
-    cd ./src/Scissorhands.WebApp
+Go to the `Scissorhands.WebApp` directory
+
+    cd Scissorhands.WebApp
     dnx web
 
 Navigate to `localhost:5000`. To stop the web server, press `Ctrl + C`.
