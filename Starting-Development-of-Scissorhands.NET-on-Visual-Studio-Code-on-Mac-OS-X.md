@@ -35,6 +35,4 @@ And choose a specific .NET version as follows:
 5. Choose `project.json /src/Scissorhands.WebApp`
 6. Now it is ready to go!
 7. Hit `Cmd + shift + p`, type `dnx web`, and `Return`
-
-Alternatively, you can use the shortcut `Cmd + L, Shift + R, Return`
 ![dnx web](https://cloud.githubusercontent.com/assets/718319/12348950/9dfbe6e4-bb20-11e5-8139-ba7770bc1e5a.png)
