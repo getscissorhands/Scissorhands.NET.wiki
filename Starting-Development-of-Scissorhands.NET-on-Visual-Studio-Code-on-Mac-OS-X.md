@@ -37,4 +37,4 @@ And choose a specific .NET version as follows:
 7. Hit `Cmd + shift + p`, type `dnx`, and select `dnx: Run Command`
 ![dnx_web](https://cloud.githubusercontent.com/assets/718319/12349305/6ffb8d96-bb23-11e5-96bf-b9730610983e.png)
 
-It automatically opens a terminal and runs Scissorhands.WebApp. Open a browser and go to `localhost:5000`
+It automatically opens a terminal and runs Scissorhands.NET. Open a browser and go to `localhost:5000`
