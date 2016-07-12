@@ -1,19 +1,33 @@
 Welcome to the Scissorhands.NET wiki!
 
-## Setup ##
+## For Writers ##
+
+### Markdown Post Format ###
+
+* [Markdown Post Format](Markdown-Post-Format)
+
+
+## For Developers ##
+
+### Application Architecture ###
+
+* [High-level Application Design](High-Level-Application-Design)
+
+
+### Development Environment Setup ###
 
 * Windows
 * [OSX](Installing-Scissorhands.NET-on-Mac-OS-X)
-* [Linux](Installing Scissorhands.NET on Ubuntu 14.04.3)
+* [Linux](Installing-Scissorhands.NET-on-Ubuntu-14.04.3)
 
 
-## Themes ##
+### Themes ###
 
 * Overview
 * Developing Themes
 
 
-## Extensions ##
+### Extensions ###
 
 * Overview
 * Developing Extensions
