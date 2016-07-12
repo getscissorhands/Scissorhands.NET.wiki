@@ -20,6 +20,8 @@ The `Header` section contains information in JSON format.
 }
 ```
 
+> NOTE: Both `datePublished` and `dateUpdated` will be automatically updated by `Scissorhands.NET`.
+
 
 ## Section Divider ##
 
