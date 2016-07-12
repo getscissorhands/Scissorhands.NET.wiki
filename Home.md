@@ -23,6 +23,7 @@ Welcome to the Scissorhands.NET wiki!
 
 ### Themes ###
 
+* [Structure](Theme-Structure)
 * Overview
 * Developing Themes
 
