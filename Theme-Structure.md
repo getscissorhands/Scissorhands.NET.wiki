@@ -10,11 +10,11 @@ Each theme package **MUST** contain at least the following two files.
 
 Following files are all optional. If any of them exists, `index.html` will replace the corresponding placeholder with them.
 
+* `post.html`
+* `page.html`
 * `_header.html`
 * `_footer.html`
 * `_sidebar.html`
-* `_post.html`
-* `_page.html`
 
 
 ## `theme.json` ##
@@ -49,29 +49,29 @@ This contains all metadata of the theme.
 This is the main file that is processed by `Scissorhands.NET`.
 
 
+### `post.html` ###
+
+This will be replaced with the placeholder, `{render:post.html}` in `index.html`.
+
+
+### `page.html` ###
+
+This will be replaced with the placeholder, `{render:page.html}` in `index.html`.
+
+
 ### `_header.html` ###
 
-This will be replaced with the placeholder, `{_header.html}` in `index.html`.
+This will be replaced with the placeholder, `{render:_header.html}` in `index.html`.
 
 
 ### `_footer.html` ###
 
-This will be replaced with the placeholder, `{_footer.html}` in `index.html`.
+This will be replaced with the placeholder, `{render:_footer.html}` in `index.html`.
 
 
 ### `_sidebar.html` ###
 
-This will be replaced with the placeholder, `{_sidebar.html}` in `index.html`.
-
-
-### `_post.html` ###
-
-This will be replaced with the placeholder, `{_post.html}` in `index.html`.
-
-
-### `_page.html` ###
-
-This will be replaced with the placeholder, `{_page.html}` in `index.html`.
+This will be replaced with the placeholder, `{render:_sidebar.html}` in `index.html`.
 
 
 ## File Locations ##
